@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Conversor de moedas</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <img class="logo" src="./assets/pngwing.com.png" alt="logo Conversor de moedas">
+
+    <main>
+
+        <label>
+
+            De
+            <select class="coins-select-to-convert"> 
+
+                <option value="brl"> BRL Real Brasileiro</option>
+               
+
+            </select>
+
+        </label>
+
+
+        <label>
+
+            Para
+
+            <select class="coins-select">
+
+                <option value="dolar"> USD Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+                <option value="libra">£ Libra</option>
+                <option value="bitcoin">₿ Bitcoin</option>
+
+            </select>
+        </label>
+
+        <label>
+
+            Valor a ser convertido:
+
+            <input class="initial-scale" placeholder=" 0.00" type="number">
+
+        </label>
+
+        <button class="convert-button">Converter</button>
+
+        <section>
+            <div  class="coins-box">
+
+                <img class="coins-img2" src="./assets/brasil 2.png" alt="bandeira do brasil">
+
+                <p class="coins" id="coins-real">Real</p>
+                <p class="coins-value-to-convert">R$ 0,00</p>
+
+            </div>
+
+            <img class="arrow-img" src="./assets/Lovepik_com-400319488-conversion-arrow-icon.png" alt="seta">
+
+            <div class="coins-box">
+
+                <img class="coins-img" src="./assets/estados-unidos (1) 1.png" alt="bandeira dos estados unidos">
+
+                <p class="coins" id="coins-dolar">Dólar Americano  </p>
+                <p class="coins-value" id="coins-new">US$ 0.0</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+<script src="./script.js"></script>
+
+</html>
